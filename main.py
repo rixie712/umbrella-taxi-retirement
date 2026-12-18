@@ -1,4 +1,4 @@
-"""Umbrella Vanishing entry, first draft after team review.
+"""Umbrella Vanishing entry, revised after team review.
 
 Umbrella voice with a grievance: a summer as a walking stick earns
 a retirement on a taxi floor.
